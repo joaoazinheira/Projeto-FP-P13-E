@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+.vscode/
+fatura_*.txt
+produtos_backup.txt
