@@ -1,13 +1,52 @@
-# GRUPO: ...
+# GRUPO: P13E
 
 # Desenvolvam o trabalho neste ficheiro.
 # Podem criar outros ficheiros e importá-los aqui.
 
 import sys
+import dados
 
 
 def main():
-    ...
+
+    if len(sys.argv) > 1:
+        ficheiro_produtos = sys.argv[1]
+
+    else:
+        ficheiro_produtos = "produtos.txt"
+
+    produtos = dados.carregar_produtos(ficheiro_produtos)
+    if produtos is None:
+        return
+    cesto = {}
+
+
+
+    while True:
+
+        print("\n=== SUPERMERCADO ONLINE ===")
+        print("1 - Consultar produtos")
+        print("2 - Adicionar produto ao carrinho")
+        print("3 - Ver carrinho")
+        print("4 - Pagar e emitir Fatura")
+        print("0 - Sair")
+        opcao = input("Escolha uma opção: ").strip()
+
+
+        if opcao == "1":
+            print(f"Escolheste: Consultar Produtos ({len(produtos)} carregados)")
+        elif opcao == "2":
+            print("Escolheste: Adicionar produto ao carrinho")
+        elif opcao == "3":
+            print("Escolheste: Ver carrinho")
+        elif opcao == "4":
+            print("Escolheste: Pagar e emitir fatura")
+        elif opcao == "0":
+            print("A encerrar...")
+            break
+
+        else:
+            print("Opção inválida! Tente novamente. ")
 
 
 if __name__ == "__main__":
