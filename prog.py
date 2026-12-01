@@ -6,9 +6,13 @@
 import sys
 import dados
 from catalogo import listar_produtos
+from adicionar import add
+
+
 
 
 def main():
+    carrinho={}
 
     if len(sys.argv) > 1:
         ficheiro_produtos = sys.argv[1]
@@ -37,7 +41,7 @@ def main():
         if opcao == "1":
             listar_produtos(produtos)
         elif opcao == "2":
-            print("Escolheste: Adicionar produto ao carrinho")
+            add(produtos, carrinho)
         elif opcao == "3":
             print("Escolheste: Ver carrinho")
         elif opcao == "4":
