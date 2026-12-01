@@ -5,7 +5,7 @@
 
 import sys
 import dados
-from catalogo import listar_produtos
+from catalogo import consultar_catalogo
 from adicionar import add
 
 
@@ -39,7 +39,7 @@ def main():
 
 
         if opcao == "1":
-            listar_produtos(produtos)
+            consultar_catalogo(produtos)
         elif opcao == "2":
             add(produtos, carrinho)
         elif opcao == "3":
