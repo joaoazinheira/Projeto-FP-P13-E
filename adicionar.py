@@ -27,6 +27,32 @@ def add(produtos, carrinho):
 
 
 
+def ver_carrinho(produtos, carrinho):
+    print("\n=== CARRINHO DE COMPRAS ===")
+
+    if not carrinho:
+        print("O carrinho está vazio.")
+        return
+
+    total = 0.0
+
+    for codigo, quantidade in carrinho.items():
+        if codigo not in produtos:
+            print(f"- Código {codigo}: produto indisponível no catálogo (Qtd: {quantidade})")
+            continue
+
+        produto = produtos[codigo]
+        nome = produto["nome"]
+        preco = float(produto.get("preco", 0.0))
+        subtotal = preco * quantidade
+        total += subtotal
+
+        print(f"- {nome} | Qtd: {quantidade} | Preço unit.: {preco:.2f} € | Subtotal: {subtotal:.2f} €")
+
+    print("-" * 40)
+    print(f"Total a pagar: {total:.2f} €")
+
+
 
 
 
