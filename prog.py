@@ -5,6 +5,7 @@
 
 import sys
 import dados
+from catalogo import listar_produtos
 
 
 def main():
@@ -34,7 +35,7 @@ def main():
 
 
         if opcao == "1":
-            print(f"Escolheste: Consultar Produtos ({len(produtos)} carregados)")
+            listar_produtos(produtos)
         elif opcao == "2":
             print("Escolheste: Adicionar produto ao carrinho")
         elif opcao == "3":
