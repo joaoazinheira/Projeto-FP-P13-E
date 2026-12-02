@@ -45,9 +45,20 @@ def ver_carrinho(produtos, carrinho):
         nome = produto["nome"]
         preco = float(produto.get("preco", 0.0))
         subtotal = preco * quantidade
+
+        desconto = 0.0 
+        if quantidade >= 5:
+            desconto = subtotal * 0.10
+            subtotal -= desconto
+
         total += subtotal
 
-        print(f"- {nome} | Qtd: {quantidade} | Preço unit.: {preco:.2f} € | Subtotal: {subtotal:.2f} €")
+
+        if desconto == 0:
+            print(f"- {nome} | Qtd: {quantidade} | Preço unit.: {preco:.2f}€ | Subtotal: {subtotal:.2f}€")
+        else:
+            print(f"- {nome} | Qtd: {quantidade} | Preço unit.: {preco:.2f}€ | Subtotal: {subtotal:.2f}€ (desconto total de {desconto:.2f}€)")
+
 
     print("-" * 40)
     print(f"Total a pagar: {total:.2f} €")
