@@ -5,7 +5,7 @@
 
 import sys
 import dados
-from catalogo import consultar_catalogo
+from catalogo import conultar_catalogos
 from adicionar import add, ver_carrinho 
 
 
