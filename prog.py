@@ -6,7 +6,7 @@
 import sys
 import dados
 from catalogo import consultar_catalogo
-from adicionar import add, ver_carrinho 
+from adicionar import add, ver_carrinho
 from pagamento import pagamento
 
 
@@ -24,7 +24,7 @@ def main():
     produtos = dados.carregar_produtos(ficheiro_produtos)
     if produtos is None:
         return
-
+    cesto = {}
 
 
 
@@ -48,15 +48,9 @@ def main():
         elif opcao == "4":
             pagamento(produtos, carrinho)
         elif opcao == "0":
-            destino = input(
-                f"Ficheiro para guardar o stock (Enter para '{ficheiro_produtos}'): "
-            ).strip()
-            if not destino:
-                destino = ficheiro_produtos
+            print("A encerrar...")
+            break
 
-            if dados.guardar_produtos(produtos, destino):
-                print("A encerrar...")
-                break
         else:
             print("Opção inválida! Tente novamente. ")
 
