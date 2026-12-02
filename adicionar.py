@@ -27,6 +27,50 @@ def add(produtos, carrinho):
     print(f"Adicionou {quantidade} x {produtos[codigo]['nome']}")
 
 
+def remove(produtos, carrinho):
+    if not carrinho:
+        print("O carrinho está vazio. Não há produtos para remover.")
+        return
+
+    ver_carrinho(produtos, carrinho)
+
+    codigo = input("\nQual é o código do produto que deseja remover? ").strip()
+    if codigo not in carrinho:
+        print("Esse produto não está no carrinho.")
+        return
+
+    qtd_atual = carrinho[codigo]
+    nome = produtos[codigo]["nome"] if codigo in produtos else f"Código {codigo}"
+
+    print(f"Tem {qtd_atual} unidade(s) de '{nome}' no carrinho.")
+    print("Deixe em branco e prima Enter para remover todas as unidades.")
+    qtd_texto = input("Quantas unidades deseja remover? ").strip()
+
+    if qtd_texto == "":
+        del carrinho[codigo]
+        print(f"Removidas todas as unidades de '{nome}' do carrinho.")
+        return
+
+
+    if not qtd_texto.isdigit():
+        print("Erro: a quantidade tem de ser um número inteiro positivo.")
+        return
+    
+    qtd_remover = int(qtd_texto)
+    if qtd_remover <= 0:
+        print("Erro: a quantidade tem de ser maior que zero.")
+        return    
+
+
+    if qtd_remover >= qtd_atual:
+        del carrinho[codigo]
+        print(f"Removeu todas as unidades ({qtd_atual}) de '{nome}' do carrinho.")
+    else:
+        carrinho[codigo] = qtd_atual - qtd_remover
+        print(f"Removeu {qtd_remover} unidades de '{nome}'. Restam {carrinho[codigo]} no carrinho.")
+
+
+
 
 
 
