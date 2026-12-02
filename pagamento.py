@@ -37,6 +37,9 @@ def pagamento(produtos, carrinho):
     print("\n" + "=" * 62)
     print(f"{'TOTAL A PAGAR:':<52}{total:>10.2f} €")
     print("=" * 62)
+
+    carrinho.clear()
+    print("\nPagamento concluído. O carrinho foi limpo para a próxima compra.")
     
 
 
