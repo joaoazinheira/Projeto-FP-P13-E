@@ -6,7 +6,7 @@
 import sys
 import dados
 from catalogo import consultar_catalogo
-from adicionar import add, ver_carrinho
+from adicionar import add, ver_carrinho, remove
 from pagamento import pagamento
 
 
@@ -25,9 +25,10 @@ def main():
     while True:
         print("\n=== SUPERMERCADO ONLINE ===")
         print("1 - Consultar produtos")
-        print("2 - Adicionar produto ao carrinho")
-        print("3 - Ver carrinho")
-        print("4 - Pagar e emitir Fatura")
+        print("2 - Adicionar produto do carrinho")
+        print("3 - Remover produto do carrinho")
+        print("4 - Ver carrinho")
+        print("5 - Pagar e emitir Fatura")
         print("0 - Sair")
         opcao = input("Escolha uma opção: ").strip()
 
@@ -36,8 +37,10 @@ def main():
         elif opcao == "2":
             add(produtos, carrinho)
         elif opcao == "3":
-            ver_carrinho(produtos, carrinho)
+            remove(produtos, carrinho)            
         elif opcao == "4":
+            ver_carrinho(produtos, carrinho)
+        elif opcao == "5":
             pagamento(produtos, carrinho)
         elif opcao == "0":
             destino = input(
