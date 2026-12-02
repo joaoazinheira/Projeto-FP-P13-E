@@ -37,7 +37,7 @@ def pagamento(produtos, carrinho):
 
             print(f"{produto['nome']:<25}{quantidade:>5}{preco:>12.2f}{desconto:>10.2f}{subtotal:>10.2f}")
 
-        print(f"{'Subtotal categoria:':<52}{subtotal:>10.2f}")
+        print(f"{'Subtotal categoria:':<52}{subtotal_categoria:>10.2f}")
 
     print("\n" + "=" * 62)
     print(f"{'TOTAL A PAGAR:':<52}{total:>10.2f} €")
