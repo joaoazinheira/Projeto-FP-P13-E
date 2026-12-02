@@ -27,6 +27,9 @@ def add(produtos, carrinho):
     print(f"Adicionou {quantidade} x {produtos[codigo]['nome']}")
 
 
+
+
+
 def remove(produtos, carrinho):
     if not carrinho:
         print("O carrinho está vazio. Não há produtos para remover.")
