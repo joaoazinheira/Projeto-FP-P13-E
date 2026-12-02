@@ -21,6 +21,7 @@ def pagamento(produtos, carrinho):
         print("\n" + categoria)
         print(f"{'Produto':<25}{'Qtd':>5}{'Preço un.':>12}{'Desconto':>10}{'Subtotal':>10}")
 
+        subtotal_categoria = 0.0
         for codigo, quantidade in itens:
             produto = produtos[codigo]
             preco = produto["preco"]
@@ -28,6 +29,7 @@ def pagamento(produtos, carrinho):
             calculo = calcular_desconto(preco, quantidade)
             desconto = calculo[1]
             subtotal = calculo[2]
+            subtotal_categoria += subtotal
             total += subtotal
 
             if "stock" in produto:

@@ -4,7 +4,8 @@ Este ficheiro tem a identificação do grupo e instruções e informações
 necessárias para os utilizadores testarem e avaliarem o trabalho.
 
 GRUPO: P13E  (Preenche aqui o nome do grupo (tipo P17X))
-
+Filipe dos Santos Gonçalves (131970)
+João Maria Anastácio Azinheira (125085)
 
 ## Informações Gerais (NÃO ALTERAR)
 
@@ -33,7 +34,22 @@ comando, descrição dos argumentos, etc.)
 (Para cada funcionalidade pedida no enunciado, indique se foi implementada
 completa ou parcialmente, e pode acrescentar outras informações relevantes.)
 
-...
+Ler a base de dados de produtos -
+
+Consultar produtos disponíveis - 
+
+Adicionar produto ao carrinho de compras -
+
+Consultar o carrinho de compras -
+
+Aplicar descontos por quantidade -
+
+Pagar e emitir fatura -
+
+Te rminar e guardar o stock -
+
+Interface e robustez -
+
 
 
 ## Funcionalidades extra
