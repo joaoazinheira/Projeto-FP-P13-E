@@ -20,7 +20,7 @@ def consultar_catalogo(produtos):
         print("2 - Filtrar por categoria")
         print("3 - Filtrar por nome")
         print("4 - Filtrar por preço máximo")
-        print("5 - Ver aoenas produtos com stock disponível")
+        print("5 - Ver apenas produtos com stock disponível")   
         print("0 - Voltar")
 
         escolha = input("Escolha uma das opções: ").strip()
