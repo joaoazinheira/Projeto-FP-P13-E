@@ -57,7 +57,7 @@ Interface e robustez -
 (Descreva aqui quaisquer funcionalidades ou aspetos extra que tenha
 acrescentado no seu trabalho.)
 
-...
+Remover produtos do carrinho - 
 
 
 ## Casos de teste
