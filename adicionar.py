@@ -112,9 +112,9 @@ def ver_carrinho(produtos, carrinho):
 
 
         if desconto == 0:
-            print(f"- {nome} | Qtd: {quantidade} | Preço unit.: {preco:.2f}€ | Subtotal: {subtotal:.2f}€")
+            print(f"-({codigo}) {nome} | Qtd: {quantidade} | Preço unit.: {preco:.2f}€ | Subtotal: {subtotal:.2f}€")
         else:
-            print(f"- {nome} | Qtd: {quantidade} | Preço unit.: {preco:.2f}€ | Subtotal: {subtotal:.2f}€ (desconto total de {desconto:.2f}€)")
+            print(f"-({codigo}) {nome} | Qtd: {quantidade} | Preço unit.: {preco:.2f}€ | Subtotal: {subtotal:.2f}€ (desconto total de {desconto:.2f}€)")
 
 
     print("-" * 40)
