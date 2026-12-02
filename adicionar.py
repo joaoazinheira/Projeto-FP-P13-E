@@ -1,10 +1,10 @@
 def add(produtos, carrinho):
-    codigo = input("Qual é o produto que deseja adicionar ao carrinho (codigo)?")
+    codigo = input("Qual é o produto que deseja adicionar ao carrinho (codigo)?").strip()
     if codigo not in produtos:
         print("Esse produto não esta no catálogo")
         return
     
-    quantidade_texto = input("Quantas embalagens quer adicionar? ")
+    quantidade_texto = input("Quantas embalagens quer adicionar? ").strip()
     if not quantidade_texto.isdigit():
         print("Erro: a quantidade tem de ser um número inteiro positivo.")
         return
@@ -19,11 +19,11 @@ def add(produtos, carrinho):
 
 
     if pedido > produtos[codigo]["stock"]:
-        print(f"Só ha {produtos[codigo]["stock"]} de {produtos[codigo]["nome"]} no stock")
+        print(f"Só ha {produtos[codigo]['stock']} de {produtos[codigo]['nome']} no stock")
         return
 
     carrinho[codigo] = pedido
-    print(f"Adicionou {quantidade} x {produtos[codigo]["nome"]}")
+    print(f"Adicionou {quantidade} x {produtos[codigo]['nome']}")
 
 
 
