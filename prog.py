@@ -7,6 +7,7 @@ import sys
 import dados
 from catalogo import consultar_catalogo
 from adicionar import add, ver_carrinho 
+from pagamento import pagamento
 
 
 
@@ -45,7 +46,7 @@ def main():
         elif opcao == "3":
             ver_carrinho(produtos, carrinho)
         elif opcao == "4":
-            print("Escolheste: Pagar e emitir fatura")
+            pagamento(produtos, carrinho)
         elif opcao == "0":
             print("A encerrar...")
             break

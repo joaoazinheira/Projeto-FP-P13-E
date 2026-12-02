@@ -1,10 +1,11 @@
+
 def add(produtos, carrinho):
     codigo = input("Qual é o produto que deseja adicionar ao carrinho (codigo)?").strip()
     if codigo not in produtos:
         print("Esse produto não esta no catálogo")
         return
     
-    quantidade_texto = input("Quantas embalagens quer adicionar? ").strip()
+    quantidade_texto = input("Quantas unidades deseja adicionar? ").strip()
     if not quantidade_texto.isdigit():
         print("Erro: a quantidade tem de ser um número inteiro positivo.")
         return
@@ -27,6 +28,17 @@ def add(produtos, carrinho):
 
 
 
+
+
+def calcular_desconto(preco_unitario, quantidade):
+    subtotal = preco_unitario * quantidade
+    desconto = subtotal * 0.10 if quantidade >= 5 else 0.0
+    return subtotal, desconto, subtotal - desconto
+
+
+
+
+
 def ver_carrinho(produtos, carrinho):
     print("\n=== CARRINHO DE COMPRAS ===")
 
@@ -44,14 +56,12 @@ def ver_carrinho(produtos, carrinho):
         produto = produtos[codigo]
         nome = produto["nome"]
         preco = float(produto.get("preco", 0.0))
-        subtotal = preco * quantidade
 
-        desconto = 0.0 
-        if quantidade >= 5:
-            desconto = subtotal * 0.10
-            subtotal -= desconto
-
+        calculo = calcular_desconto(preco, quantidade)
+        desconto = calculo[1]
+        subtotal = calculo[2]
         total += subtotal
+        
 
 
         if desconto == 0:
@@ -62,6 +72,9 @@ def ver_carrinho(produtos, carrinho):
 
     print("-" * 40)
     print(f"Total a pagar: {total:.2f} €")
+
+
+
 
 
 
