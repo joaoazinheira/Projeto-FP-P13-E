@@ -10,26 +10,19 @@ from adicionar import add, ver_carrinho
 from pagamento import pagamento
 
 
-
-
 def main():
-    carrinho={}
+    carrinho = {}
 
     if len(sys.argv) > 1:
         ficheiro_produtos = sys.argv[1]
-
     else:
         ficheiro_produtos = "produtos.txt"
 
     produtos = dados.carregar_produtos(ficheiro_produtos)
     if produtos is None:
         return
-    cesto = {}
-
-
 
     while True:
-
         print("\n=== SUPERMERCADO ONLINE ===")
         print("1 - Consultar produtos")
         print("2 - Adicionar produto ao carrinho")
@@ -37,7 +30,6 @@ def main():
         print("4 - Pagar e emitir Fatura")
         print("0 - Sair")
         opcao = input("Escolha uma opção: ").strip()
-
 
         if opcao == "1":
             consultar_catalogo(produtos)
@@ -48,13 +40,18 @@ def main():
         elif opcao == "4":
             pagamento(produtos, carrinho)
         elif opcao == "0":
-            print("A encerrar...")
-            break
+            destino = input(
+                f"Ficheiro para guardar o stock (Enter para '{ficheiro_produtos}'): "
+            ).strip()
+            if not destino:
+                destino = ficheiro_produtos
 
+            if dados.guardar_produtos(produtos, destino):
+                print("A encerrar...")
+                break
         else:
-            print("Opção inválida! Tente novamente. ")
+            print("Opção inválida! Tente novamente.")
 
 
 if __name__ == "__main__":
     main()
-
