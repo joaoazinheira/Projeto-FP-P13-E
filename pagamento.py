@@ -30,6 +30,9 @@ def pagamento(produtos, carrinho):
             subtotal = calculo[2]
             total += subtotal
 
+            if "stock" in produto:
+                produto["stock"] = max(0, int(produto["stock"]) - quantidade)
+
             print(f"{produto['nome']:<25}{quantidade:>5}{preco:>12.2f}{desconto:>10.2f}{subtotal:>10.2f}")
 
         print(f"{'Subtotal categoria:':<52}{subtotal:>10.2f}")
