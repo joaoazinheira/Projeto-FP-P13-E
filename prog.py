@@ -50,7 +50,7 @@ def main():
                 print("A encerrar...")
                 break
         else:
-            print("Opção inválida! Tente novamente.")
+            print("Opção inválida! Tente novamente.")   
 
 
 if __name__ == "__main__":
