@@ -32,7 +32,15 @@ Todos os ficheiros `.py` devem permanecer no mesmo diretório.
 (Coloque aqui instruções para executar o programa, exemplos de linhas de
 comando, descrição dos argumentos, etc.)
 
-...
+No diretório onde estão todos os ficheiros `.py`, executar o ficheiro
+principal com Python 3:
+    python3 prog.py produtos.txt
+
+Depois de carregada a base de dados, o programa apresenta o menu principal 
+e pede os dados necessários em cada opção (por exemplo, o código do produto 
+e a quantidade). 
+Não é necessária qualquer instalação de pacotes ou bibliotecas externas.
+
 
 
 ## Funcionalidades base
