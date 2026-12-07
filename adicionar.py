@@ -1,6 +1,6 @@
 
 def add(produtos, carrinho):
-    codigo = input("Qual é o produto que deseja adicionar ao carrinho (codigo)?").strip()
+    codigo = input("Qual é o produto que deseja adicionar ao carrinho (codigo)? ").strip()
     if codigo not in produtos:
         print("Esse produto não esta no catálogo")
         return
