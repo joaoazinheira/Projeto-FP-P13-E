@@ -7,10 +7,13 @@ GRUPO: P13E
 Filipe dos Santos Gonçalves (131970)
 João Maria Anastácio Azinheira (125085)
 
+
+
 ## Informações Gerais (NÃO ALTERAR)
 
 O código tem de ser fornecido em ficheiros Python, em codificação UTF-8,
 e tem de ser executável num ambiente Unix standard (Linux, WSL ou MacOS).
+
 
 
 ## Instalação
@@ -134,10 +137,35 @@ categoria, preço máximo e disponibilidade de stock, reutilizando sempre a
 mesma tabela formatada.
 
 
+
 ## Casos de teste
 
 (Coloque aqui sugestões de casos de teste, que entenda serem relevantes para
 demonstrar a correção e robustez e funcionalidades do seu programa.)
 
-...
+Consultar: 
+Experimentar todos os filtros (categoria, nome, preço maximo, produto em stock)
+
+Adicionar ao carrinho: 
+Código inexistente, quantidade inválida, quantidade superior ao stock, quantidade igual ao stock, 
+adicionar um produto ja no carrinho 
+
+Remover do carrinho: 
+Se o carrinho estiver vazio aparece carrinho vazio, produto que nao esteja no carrinho, remover so 
+algumas unidades, remover todas as unidades(campo em branco), quantidade a remover maior ou
+igual à existente.
+
+Ver carrinho: 
+vazio, produto com desconto(≥5 unidades) e sem desconto(<5 unidades).
+
+Pagar: 
+carrinho vazio, produtos de várias categorias (agrupamento, subtotais por categoria, total geral, desconto),
+stock reduzido e carrinho limpo após o pagamento, tentar comprar mais do que o stock já reduzido.
+
+Terminar e guardar: 
+Gravar no ficheiro original (Enter), gravar noutro ficheiro, mantendo o original intacto.
+
+Robustez: opção de menu inválida em qualquer sub-menu.
+
+
 
