@@ -25,7 +25,7 @@ def main():
     while True:
         print("\n=== SUPERMERCADO ONLINE ===")
         print("1 - Consultar produtos")
-        print("2 - Adicionar produto do carrinho")
+        print("2 - Adicionar produto ao carrinho")
         print("3 - Remover produto do carrinho")
         print("4 - Ver carrinho")
         print("5 - Pagar e emitir Fatura")
