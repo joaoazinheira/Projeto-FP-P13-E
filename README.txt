@@ -7,6 +7,8 @@ GRUPO: P13E
 Filipe dos Santos Gonçalves (131970)
 João Maria Anastácio Azinheira (125085)
 
+Link do Projeto no Github: https://github.com/joaoazinheira/Projeto-FP-P13-E
+
 
 
 ## Informações Gerais (NÃO ALTERAR)
@@ -32,8 +34,7 @@ Todos os ficheiros `.py` devem permanecer no mesmo diretório.
 
 ## Executar o programa
 
-(Coloque aqui instruções para executar o programa, exemplos de linhas de
-comando, descrição dos argumentos, etc.)
+
 
 No diretório onde estão todos os ficheiros `.py`, executar o ficheiro
 principal com Python 3:
@@ -42,7 +43,7 @@ principal com Python 3:
 Depois de carregada a base de dados, o programa apresenta o menu principal 
 e pede os dados necessários em cada opção (por exemplo, o código do produto 
 e a quantidade). 
-Não é necessária qualquer instalação de pacotes ou bibliotecas externas.
+
 
 
 
@@ -105,7 +106,8 @@ original), grava os dados atualizados no mesmo formato original com cabeçalho
 e preços a duas casas decimais, trata erros de escrita (`OSError`) e só
 encerra o programa se a gravação tiver sucesso.
 
-Interface e robustez - Menus intuitivos em ciclos `while True` com proteção contra opções inválidas,
+Interface e robustez - Completa.
+Menus intuitivos em ciclos `while True` com proteção contra opções inválidas,
 inputs não numéricos, valores negativos ou nulos, códigos inexistentes,
 excesso de stock, carrinho vazio e erros de leitura/escrita de ficheiros.
 
@@ -140,23 +142,22 @@ mesma tabela formatada.
 
 ## Casos de teste
 
-(Coloque aqui sugestões de casos de teste, que entenda serem relevantes para
-demonstrar a correção e robustez e funcionalidades do seu programa.)
+
 
 Consultar: 
-Experimentar todos os filtros (categoria, nome, preço maximo, produto em stock)
+Experimentar todos os filtros (categoria, nome, preço máximo, produto em stock)
 
 Adicionar ao carrinho: 
 Código inexistente, quantidade inválida, quantidade superior ao stock, quantidade igual ao stock, 
-adicionar um produto ja no carrinho 
+adicionar um produto já no carrinho 
 
 Remover do carrinho: 
-Se o carrinho estiver vazio aparece carrinho vazio, produto que nao esteja no carrinho, remover so 
-algumas unidades, remover todas as unidades(campo em branco), quantidade a remover maior ou
+Se o carrinho estiver vazio aparece carrinho vazio, produto que não esteja no carrinho, remover só 
+algumas unidades, remover todas as unidades (campo em branco), quantidade a remover maior ou
 igual à existente.
 
 Ver carrinho: 
-vazio, produto com desconto(≥5 unidades) e sem desconto(<5 unidades).
+vazio, produto com desconto (≥5 unidades) e sem desconto (<5 unidades).
 
 Pagar: 
 carrinho vazio, produtos de várias categorias (agrupamento, subtotais por categoria, total geral, desconto),
