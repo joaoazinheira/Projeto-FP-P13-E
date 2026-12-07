@@ -25,7 +25,7 @@ O programa foi desenvolvido apenas com Python 3 e a sua biblioteca padrão
 - adicionar.py  (gestão do carrinho: adicionar, remover, ver e descontos)
 - pagamento.py  (emissão de fatura, atualização de stock e limpeza do carrinho)
 
-Todos os ficheiros `.py` devem permanecer na mesma diretoria.
+Todos os ficheiros `.py` devem permanecer no mesmo diretório.
 
 ## Executar o programa
 
