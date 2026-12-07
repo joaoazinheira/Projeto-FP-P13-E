@@ -54,13 +54,38 @@ listagem completa e filtros por categoria (ignora maiúsculas/minúsculas),
 por nome (pesquisa parcial), por preço máximo (aceita vírgula ou ponto e
 valida valores negativos/inválidos) e apenas produtos com stock disponível.
 
-Adicionar produto ao carrinho de compras -
+Adicionar produto ao carrinho de compras - Completa.
+Implementada em `adicionar.py` (`add`). Pede o código do produto e a
+quantidade, valida que o código existe no catálogo e que a quantidade é um
+número inteiro positivo, e soma a quantidade à que já estiver no carrinho
+para esse produto. Não permite adicionar mais unidades do que o stock
+disponível, considerando também as unidades já no carrinho, e confirma a
+adição com o nome do produto e a quantidade adicionada.
 
-Consultar o carrinho de compras -
+Consultar o carrinho de compras - Completa.
+Implementada em `adicionar.py` (`ver_carrinho`). Mostra, por produto, o
+código, o nome, a quantidade, o preço unitário e o subtotal, indicando o
+valor do desconto quando aplicável, e apresenta o total a pagar. Se o
+carrinho estiver vazio, informa que não há produtos. Produtos que já não
+estejam no catálogo são assinalados como indisponíveis, sem interromper a
+listagem dos restantes.
 
-Aplicar descontos por quantidade -
+Aplicar descontos por quantidade - Completa.
+Implementada em `adicionar.py` (`calcular_desconto`) e usada tanto na
+consulta do carrinho (`ver_carrinho`) como no pagamento (`pagamento.py`).
+Aplica um desconto de 10% ao subtotal de um produto quando a quantidade
+desse produto no carrinho é igual ou superior a 5 unidades; abaixo de 5
+unidades não há desconto. O valor do desconto e o subtotal já com desconto
+são apresentados ao utilizador.
 
-Pagar e emitir fatura -
+Pagar e emitir fatura - Completa.
+Implementada em `pagamento.py` (`pagamento`). Se o carrinho estiver vazio,
+informa que não há nada para pagar. Caso contrário, emite uma fatura com
+os produtos agrupados por categoria, indicando por produto a quantidade,
+o preço unitário, o desconto aplicado e o subtotal, seguida do subtotal de
+cada categoria e do total a pagar. Depois do pagamento, atualiza o stock
+de cada produto comprado, limpa o carrinho para a próxima compra e confirma
+que o pagamento foi concluído.
 
 Terminar e guardar o stock - Completa.
 Implementada na opção `0` de `prog.py` em conjunto com `guardar_produtos`
@@ -80,7 +105,15 @@ excesso de stock, carrinho vazio e erros de leitura/escrita de ficheiros.
 (Descreva aqui quaisquer funcionalidades ou aspetos extra que tenha
 acrescentado no seu trabalho.)
 
-Remover produtos do carrinho - 
+Remover produtos do carrinho - Completa.
+Implementada em `adicionar.py` (`remove`). Mostra primeiro o conteúdo do
+carrinho e pede o código do produto a remover. Permite remover apenas
+algumas unidades ou, deixando a quantidade em branco e premindo Enter,
+remover todas as unidades desse produto. Valida que o produto está no
+carrinho e que a quantidade a remover é um número inteiro positivo; se a
+quantidade indicada for igual ou superior à quantidade no carrinho, remove
+o produto por completo. Se o carrinho estiver vazio, informa que não há
+produtos para remover.
 
 Escolha do ficheiro de gravação ao sair - Completa.
 Ao encerrar o programa, o utilizador pode gravar o stock atualizado num novo
